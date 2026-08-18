@@ -1,0 +1,15 @@
+# Node modules
+node_modules/
+
+# Playwright auth states & artifacts
+.auth/*.json
+!.auth/.gitkeep
+test-results/
+playwright-report/
+playwright/.cache/
+
+# Environment files & system files
+.env
+.env.local
+.DS_Store
+Thumbs.db

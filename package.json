@@ -1,0 +1,33 @@
+{
+  "name": "advance-traffic-frs-automation",
+  "version": "1.0.0",
+  "description": "Playwright TypeScript Automation Framework for Advance Traffic Management System (FRS)",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:auth": "playwright test --project=setup",
+    "test:projects": "playwright test specs/projects/",
+    "test:reports": "playwright test specs/reports/",
+    "test:billing": "playwright test specs/billing/",
+    "test:permissions": "playwright test specs/permissions/",
+    "report": "playwright show-report"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "testing",
+    "automation",
+    "frs"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.42.1",
+    "@types/node": "^20.11.24",
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "csv-parse": "^5.5.5"
+  }
+}
